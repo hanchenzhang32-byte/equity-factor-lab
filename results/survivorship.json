@@ -1,0 +1,18 @@
+{
+  "research": {
+    "ew_universe_gross": 0.107504,
+    "rsp": 0.088249,
+    "bias_ann": 0.019255,
+    "strategy_pit": 0.097598,
+    "strategy_today_members": 0.106619,
+    "naive_inflation_ann": 0.00902
+  },
+  "test": {
+    "ew_universe_gross": 0.127628,
+    "rsp": 0.12299,
+    "bias_ann": 0.004638,
+    "strategy_pit": 0.096135,
+    "strategy_today_members": 0.103833,
+    "naive_inflation_ann": 0.007698
+  }
+}

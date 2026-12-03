@@ -1,0 +1,235 @@
+{
+  "window": [
+    "2005-01-01",
+    "2018-12-31"
+  ],
+  "factors": {
+    "mom_12_1": {
+      "months": 168,
+      "mean_ic": 0.002825,
+      "ic_std": 0.20593,
+      "t_stat": 0.177834,
+      "ic_ir_ann": 0.047528,
+      "share_positive": 0.529762,
+      "quintile_ann_return": {
+        "1": 0.117155,
+        "2": 0.119393,
+        "3": 0.107266,
+        "4": 0.091862,
+        "5": 0.088344
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": -0.063997,
+        "ann_vol": 0.198991,
+        "sharpe": -0.214971,
+        "max_drawdown": -0.758592,
+        "hit_rate": 0.511905
+      },
+      "top_quintile": {
+        "months": 168,
+        "ann_return": 0.081499,
+        "ann_vol": 0.159528,
+        "sharpe": 0.497291,
+        "max_drawdown": -0.51195,
+        "hit_rate": 0.64881
+      },
+      "top_quintile_alpha_vs_ew": {
+        "alpha": -0.000692,
+        "beta": 0.853519,
+        "t_alpha": -0.439841,
+        "t_beta": 8.737745,
+        "n": 168,
+        "alpha_ann": -0.008268
+      }
+    },
+    "str_1m": {
+      "months": 168,
+      "mean_ic": 0.011872,
+      "ic_std": 0.160889,
+      "t_stat": 0.956446,
+      "ic_ir_ann": 0.255621,
+      "share_positive": 0.511905,
+      "quintile_ann_return": {
+        "1": 0.087421,
+        "2": 0.108557,
+        "3": 0.111468,
+        "4": 0.120358,
+        "5": 0.100895
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": 0.012986,
+        "ann_vol": 0.128915,
+        "sharpe": 0.164528,
+        "max_drawdown": -0.427055,
+        "hit_rate": 0.52381
+      },
+      "top_quintile": {
+        "months": 168,
+        "ann_return": 0.080181,
+        "ann_vol": 0.21192,
+        "sharpe": 0.41671,
+        "max_drawdown": -0.715401,
+        "hit_rate": 0.595238
+      },
+      "top_quintile_alpha_vs_ew": {
+        "alpha": -0.003371,
+        "beta": 1.254202,
+        "t_alpha": -2.175714,
+        "t_beta": 26.087625,
+        "n": 168,
+        "alpha_ann": -0.039713
+      }
+    },
+    "lowvol": {
+      "months": 168,
+      "mean_ic": 0.000573,
+      "ic_std": 0.253903,
+      "t_stat": 0.029245,
+      "ic_ir_ann": 0.007816,
+      "share_positive": 0.47619,
+      "quintile_ann_return": {
+        "1": 0.119539,
+        "2": 0.0951,
+        "3": 0.103472,
+        "4": 0.104191,
+        "5": 0.099674
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": -0.066818,
+        "ann_vol": 0.211711,
+        "sharpe": -0.213062,
+        "max_drawdown": -0.775263,
+        "hit_rate": 0.482143
+      },
+      "top_quintile": {
+        "months": 168,
+        "ann_return": 0.097598,
+        "ann_vol": 0.100994,
+        "sharpe": 0.852851,
+        "max_drawdown": -0.352291,
+        "hit_rate": 0.672619
+      },
+      "top_quintile_alpha_vs_ew": {
+        "alpha": 0.002951,
+        "beta": 0.497639,
+        "t_alpha": 2.147538,
+        "t_beta": 12.200767,
+        "n": 168,
+        "alpha_ann": 0.035987
+      }
+    },
+    "ltr_36_13": {
+      "months": 168,
+      "mean_ic": -0.011176,
+      "ic_std": 0.154877,
+      "t_stat": -0.935326,
+      "ic_ir_ann": -0.249976,
+      "share_positive": 0.47619,
+      "quintile_ann_return": {
+        "1": 0.1006,
+        "2": 0.112214,
+        "3": 0.101664,
+        "4": 0.103526,
+        "5": 0.112194
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": 0.007872,
+        "ann_vol": 0.120506,
+        "sharpe": 0.124406,
+        "max_drawdown": -0.408674,
+        "hit_rate": 0.5
+      },
+      "top_quintile": {
+        "months": 168,
+        "ann_return": 0.107096,
+        "ann_vol": 0.198891,
+        "sharpe": 0.55008,
+        "max_drawdown": -0.592237,
+        "hit_rate": 0.589286
+      },
+      "top_quintile_alpha_vs_ew": {
+        "alpha": -0.000853,
+        "beta": 1.166446,
+        "t_alpha": -0.554488,
+        "t_beta": 23.427545,
+        "n": 168,
+        "alpha_ann": -0.010188
+      }
+    }
+  },
+  "selected": [
+    "lowvol"
+  ],
+  "rule": "top-quintile CAPM alpha vs EW universe > 0 with NW t >= 2.0 (iteration 2)",
+  "iteration_1_rule": "mean IC > 0 and t >= 2.0",
+  "iteration_1_selected": [],
+  "strategy": {
+    "window": [
+      "2005-01-31",
+      "2018-12-31"
+    ],
+    "strategy": {
+      "months": 168,
+      "ann_return": 0.097598,
+      "ann_vol": 0.100994,
+      "sharpe": 0.852851,
+      "max_drawdown": -0.352291,
+      "hit_rate": 0.672619,
+      "avg_monthly_turnover": 0.158553
+    },
+    "strategy_gross": {
+      "months": 168,
+      "ann_return": 0.099674,
+      "ann_vol": 0.100984,
+      "sharpe": 0.871717,
+      "max_drawdown": -0.349625,
+      "hit_rate": 0.678571
+    },
+    "ew_universe": {
+      "months": 168,
+      "ann_return": 0.106687,
+      "ann_vol": 0.161163,
+      "sharpe": 0.636428,
+      "max_drawdown": -0.536785,
+      "hit_rate": 0.672619
+    },
+    "spy": {
+      "months": 168,
+      "ann_return": 0.082367,
+      "ann_vol": 0.139235,
+      "sharpe": 0.552772,
+      "max_drawdown": -0.507848,
+      "hit_rate": 0.666667
+    },
+    "rsp": {
+      "months": 168,
+      "ann_return": 0.088249,
+      "ann_vol": 0.162837,
+      "sharpe": 0.528072,
+      "max_drawdown": -0.555646,
+      "hit_rate": 0.666667
+    },
+    "alpha_vs_ew_universe": {
+      "alpha": 0.002951,
+      "beta": 0.497639,
+      "t_alpha": 2.147538,
+      "t_beta": 12.200767,
+      "n": 168,
+      "alpha_ann": 0.035987
+    },
+    "alpha_vs_spy": {
+      "alpha": 0.003358,
+      "beta": 0.599801,
+      "t_alpha": 2.640228,
+      "t_beta": 17.173648,
+      "n": 168,
+      "alpha_ann": 0.04105
+    },
+    "excess_vs_ew_ann": -0.009088,
+    "avg_holdings": 66.583333
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "window": [
+    "2005-01-01",
+    "2018-12-31"
+  ],
+  "factors": {
+    "mom_12_1": {
+      "months": 168,
+      "mean_ic": 0.002825,
+      "ic_std": 0.20593,
+      "t_stat": 0.177834,
+      "ic_ir_ann": 0.047528,
+      "share_positive": 0.529762,
+      "quintile_ann_return": {
+        "1": 0.117155,
+        "2": 0.119393,
+        "3": 0.107266,
+        "4": 0.091862,
+        "5": 0.088344
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": -0.063997,
+        "ann_vol": 0.198991,
+        "sharpe": -0.214971,
+        "max_drawdown": -0.758592,
+        "hit_rate": 0.511905
+      }
+    },
+    "str_1m": {
+      "months": 168,
+      "mean_ic": 0.011872,
+      "ic_std": 0.160889,
+      "t_stat": 0.956446,
+      "ic_ir_ann": 0.255621,
+      "share_positive": 0.511905,
+      "quintile_ann_return": {
+        "1": 0.087421,
+        "2": 0.108557,
+        "3": 0.111468,
+        "4": 0.120358,
+        "5": 0.100895
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": 0.012986,
+        "ann_vol": 0.128915,
+        "sharpe": 0.164528,
+        "max_drawdown": -0.427055,
+        "hit_rate": 0.52381
+      }
+    },
+    "lowvol": {
+      "months": 168,
+      "mean_ic": 0.000573,
+      "ic_std": 0.253903,
+      "t_stat": 0.029245,
+      "ic_ir_ann": 0.007816,
+      "share_positive": 0.47619,
+      "quintile_ann_return": {
+        "1": 0.119539,
+        "2": 0.0951,
+        "3": 0.103472,
+        "4": 0.104191,
+        "5": 0.099674
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": -0.066818,
+        "ann_vol": 0.211711,
+        "sharpe": -0.213062,
+        "max_drawdown": -0.775263,
+        "hit_rate": 0.482143
+      }
+    },
+    "ltr_36_13": {
+      "months": 168,
+      "mean_ic": -0.011176,
+      "ic_std": 0.154877,
+      "t_stat": -0.935326,
+      "ic_ir_ann": -0.249976,
+      "share_positive": 0.47619,
+      "quintile_ann_return": {
+        "1": 0.1006,
+        "2": 0.112214,
+        "3": 0.101664,
+        "4": 0.103526,
+        "5": 0.112194
+      },
+      "q5_minus_q1": {
+        "months": 168,
+        "ann_return": 0.007872,
+        "ann_vol": 0.120506,
+        "sharpe": 0.124406,
+        "max_drawdown": -0.408674,
+        "hit_rate": 0.5
+      }
+    }
+  },
+  "selected": [],
+  "rule": "mean IC > 0 and t >= 2.0"
+}

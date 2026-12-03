@@ -1,0 +1,21 @@
+{
+  "factors": [
+    "lowvol"
+  ],
+  "weights": "equal",
+  "quantiles": 5,
+  "hold": "top quintile, equal weight",
+  "rebalance": "monthly",
+  "cost_bps_per_side": 10.0,
+  "research_window": [
+    "2005-01-01",
+    "2018-12-31"
+  ],
+  "test_window": [
+    "2019-01-01",
+    "2026-10-31"
+  ],
+  "selection_rule": "top-quintile CAPM alpha vs EW universe > 0 with NW t >= 2.0 (iteration 2)",
+  "frozen_at": "2026-12-03T20:10:56+00:00",
+  "code_fingerprint": "603f6675b0989ede"
+}
