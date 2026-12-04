@@ -1,5 +1,7 @@
 # equity-factor-lab
 
+[![CI](https://github.com/hanchenzhang32-byte/equity-factor-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/hanchenzhang32-byte/equity-factor-lab/actions/workflows/ci.yml)
+
 A price-based multi-factor stock selection study on the US large-cap market, built so that the result can be trusted. It uses a point-in-time S&P 500 universe, a research period and a test period separated by a frozen configuration, a test period run exactly once, and a measured survivorship bias.
 
 **Result in one line.** The pre-registered rules selected low volatility. Out of sample (2019–2026) it did what a defensive factor should: volatility was 22% lower, beta 0.64, and the worst drawdown was −20% against −27%. **It earned no alpha** (+0.5% a year, t = 0.23) and lagged the market in a strong bull run. Two of the four frozen hypotheses held.
